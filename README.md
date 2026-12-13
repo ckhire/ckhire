@@ -1,38 +1,46 @@
-## 👋 Hi
-- With more than 8 years of professional experience I have expertise in deploying AI Models for Large Scale VMS Products providing real-time analytics and deployed over Server, Cloud and Edge
-- Thanks to my previous working on SQL Optimzer with proprietary contribution in Tree Parsing, Backpropagation and Tree Optimization Algorithm I precieve Neural Network functioning as different Tree Algorithms
-- 🤠 I had lot of fun and learning while working intensively on Neural Network model parsing, converting to various frameworks, creating optimized files, implementing optimized network definition
-- 💦 Last few years gave me an opportunity to contribute in every stage of AI-pipeline from data-collection to AI model deployment and creating products and libraries around AI models
-- 🧠 Few hrs of week I spend in experimenting with new NN Architecture, playing with Optimiser Algorithm, trying different training strategies.
-- 🧩 Currently I am actively working on extracting unique features from SSD without having additonal training
-- 👷 I am open to contributing in AI it may be designing neural networks, formulating training strategies or writing new products for AI or with AI
-- 📫 You can reach me on: ckhire91@gmail.com  
+<div align="center">
 
-<table>
-<tr><td> <a href="https://devchait.github.io/docs/blog/">devchait.github.io</a>
+# Chaitanya Khire
 
-</td>
-<td>
-<b>Expertise:</b><br><br>
-  &bull;  Effective Problem Solving <br>
-      &bull;  Leading developers to extract there best <br>
-      &bull;  Architecting the VMS Product suite with real-time Analytics <br>
-      &bull;  Researching and selecting efficient tools for creating faster cost-effective AI/ML solutions<br>
-      &bull;  Designing Frameworks from scratch to leading them to full-fledge working suite<br>
-      &bull;  Selecting and formulating easy to contribute framework giving rise to automatic creation of new Products and automating existing workflows without explicit requirement for automation <br>
-      &bull;  Graph parsing algorithm, Tree Optimization Algorithm, Backtracking learning Algorithm <br>
-      &bull;  Working with PyTorch deep learning framework for design and implementation of CNN's for image recognition, 
-classification, retrieval problems <br>
-      &bull;  Deploying NN models to highly optimized IE's including NVIDIA TensorRT, Intel Openvino, TFlite and Android NDK's <br>
-      &bull;  Optimizing end-to-end inference pipeline, Desigining new inferencing strategies for having larger throughput
-  </td>
-  </tr>
-</table>
+**HPC & AI Engineer · Agentic AI & LLM Systems · Healthcare AI (HIPAA / PHI)**
 
+11 years of engineering · 8+ years building AI/ML systems from research to production
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-khire-7b35419a)
+[![Email](https://img.shields.io/badge/Email-ckhire91%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ckhire91@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-devchait.github.io-24292F?style=for-the-badge&logo=githubpages&logoColor=white)](https://devchait.github.io/docs/blog/)
+[![Resume](https://img.shields.io/badge/Resume-View-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white)](https://resume.io/r/DtVYeBl6O)
+
+</div>
 
 ---
 
-### :writing_hand: Articles : 
+## About me
+
+I'm an AI and HPC engineering leader. As **HPC Specialist at Emtensor**, I architect a medical electromagnetic image reconstruction product under **IEC 62304**: GPU-accelerated 3D FDTD and Helmholtz solvers (reconstruction cut from **23 to 13 minutes**), MONAI brain segmentation, and compliant cloud, on-premise and regional deployment.
+
+I designed and architected a **HIPAA-compliant agentic Laboratory Experiment Management System** for medical image reconstruction research, with RAG, LLM-as-a-judge evaluation, guardrails and human-in-the-loop review. I've also run **research on LLM-as-a-judge strategy** and built **SWE coding agents with their judges and evaluation harness**, plus MCP servers and tools.
+
+I'm known for building the **foundational frameworks other engineers build on**: plugin- and pipeline-oriented AI libraries, shared tooling and MLOps practices adopted across teams. I've led teams of up to 15 engineers internationally while staying hands-on as the top technical reviewer.
+
+---
+
+## Core expertise
+
+| Area | What I do |
+| --- | --- |
+| **Agent architecture & orchestration** | LLM agents with tool use, RAG and multi-step workflows, including SWE coding agents; MCP server and tool development; LangChain / LangGraph orchestration; human-in-the-loop checkpoints, guardrails and graceful fallback |
+| **Retrieval & knowledge** | RAG pipelines, FAISS vector search, enterprise knowledge retrieval and API discovery; NVIDIA NIM-based serving |
+| **Reliability, evaluation & safety** | LLM-as-a-judge with multiple judges over multiple attempts, a prompt association matrix for fair scoring, judge tuning and evaluation harnesses for coding agents; clinical-grade metrics (Dice, IoU, Hausdorff, uncertainty) and Grad-CAM explainability |
+| **Medical device & PHI-safe engineering** | IEC 62304 lifecycle, SBOM and vulnerability management, HIPAA safeguards, PHI encryption, de-identification, role-based access, immutable audit trails, secure SDLC and threat modelling |
+| **Scale, latency & cost** | Multi-GPU, multi-node solvers and inference (CUDA, NCCL, MPI) on NVIDIA T4 / A100 / H100 and Ada clusters; Triton serving, async pipelines, batching and caching; CUDA / TensorRT optimisation (40% latency cut, 38% more throughput on the same hardware) |
+| **Foundational frameworks & platform** | Reusable, plugin-oriented AI libraries and shared tooling that let junior engineers ship quickly; MLOps with MLflow, DVC and CI/CD |
+| **Model development & adaptation** | PyTorch training of custom architectures, MONAI 3D U-Net segmentation, transfer learning, ONNX graph optimisation, deployment across cloud and edge SoCs |
+| **Leadership** | Technical vision and roadmap, team building and mentoring, engineering standards, and the technical voice for AI with product, clinical and executive stakeholders |
+
+---
+
+### :writing_hand: Articles
 ✔️🖋️ [Simple CI/CD Setup with Gitea](/docs/ci_cd_gitea.md) <br>
 ✔️🖋️ [Streamlined On-Premise Code Collaboration: Introducing Gitea - Your Effortless Open-Source GitHub Alternative](/docs/gitea.md) <br>
 ☄️🥇 [AI developement evolution & AI/NN End-to-end Pipeline.](/docs/reserch-phs.md) <br>
@@ -46,36 +54,36 @@ classification, retrieval problems <br>
 ☄️🥇 [Good Design Patterns and coding Practices leading to automatic formation of large AI ecosystem suite](/docs/ai-ecosystem.md) <br>
 ☄️🥇 [Simple Yolov5 Pre-processing CPU vs GPU](https://github.com/ckhire/video-analytics-labs/blob/master/Pre_Processing_CPU_vs_GPU_yolov5.md) <br>
 
-### 🛠️ Skills :
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pytorch](https://img.shields.io/badge/PyTorch-EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Tensorrt](https://img.shields.io/badge/NVIDIA-76B900.svg?style=for-the-badge&logo=NVIDIA&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge&logo=C++&logoColor=white)
-![Weights&Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=WeightsAndBiases&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dataversioncontrol&logoColor=white)
-![Groovy](https://img.shields.io/badge/apache%20Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Spark](https://img.shields.io/badge/Apache_Spark-FFFFFF?style=for-the-badge&logo=apachespark&logoColor=#E35A16)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![GithubActions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=for-the-badge&logo=rabbitmq&logoColor=white)
-![PostgresSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
-
+More on my blog: [devchait.github.io](https://devchait.github.io/docs/blog/)
 
 ---
 
-### :fire: My Stats :
+### 🛠️ Skills
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=devchait&theme=dark&background=000000)](https://git.io/streak-stats) 
+**Languages & GPU**
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![Groovy](https://img.shields.io/badge/apache%20Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
+
+**AI / ML**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![MONAI](https://img.shields.io/badge/MONAI-1E88E5?style=for-the-badge) ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge) ![Weights&Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=WeightsAndBiases&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
+
+**MLOps, cloud & data**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dataversioncontrol&logoColor=white) ![GithubActions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) ![Spark](https://img.shields.io/badge/Apache_Spark-FFFFFF?style=for-the-badge&logo=apachespark&logoColor=#E35A16) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=for-the-badge&logo=rabbitmq&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![PostgresSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Tools**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
+
+---
+
+### :fire: My Stats
+
+[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=devchait&theme=dark&background=000000)](https://git.io/streak-stats)
 ![Github Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=devchait&show_icons=true&theme=dark) <br>
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=devchait&theme=dark)](https://github.com/ckhire/github-readme-stats)<br>
 ![Profile Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2F{ckhire}1212%2Fhit-counter)
 
+---
 
-### Social
-[📖](https://resume.io/r/DtVYeBl6O) [LinkedIn](https://www.linkedin.com/in/chaitanya-khire-7b35419a)
+### 📫 Get in touch
+
+Open to conversations about agentic AI, healthcare and medical imaging AI, and GPU/HPC performance work.
+Email [ckhire91@gmail.com](mailto:ckhire91@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/chaitanya-khire-7b35419a).
