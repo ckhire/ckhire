@@ -8,7 +8,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-khire-7b35419a)
 [![Email](https://img.shields.io/badge/Email-ckhire91%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ckhire91@gmail.com)
-[![Blog](https://img.shields.io/badge/Blog-devchait.github.io-24292F?style=for-the-badge&logo=githubpages&logoColor=white)](https://devchait.github.io/docs/blog/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ckhire.github.io-22D3EE?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckhire.github.io)
+[![Blog](https://img.shields.io/badge/Blog-Read-7C3AED?style=for-the-badge&logo=readme&logoColor=white)](https://ckhire.github.io/blog/)
 [![Resume](https://img.shields.io/badge/Resume-View-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white)](https://resume.io/r/DtVYeBl6O)
 
 </div>
@@ -44,20 +45,20 @@ Hi, I'm Chaitanya. I write code that makes GPUs work hard, and lately, code that
 ---
 
 ### :writing_hand: Articles
-✔️🖋️ [Simple CI/CD Setup with Gitea](/docs/ci_cd_gitea.md) <br>
-✔️🖋️ [Streamlined On-Premise Code Collaboration: Introducing Gitea - Your Effortless Open-Source GitHub Alternative](/docs/gitea.md) <br>
-☄️🥇 [AI developement evolution & AI/NN End-to-end Pipeline.](/docs/reserch-phs.md) <br>
-☄️🥇 [Resposnible for design & implementation of ML workflow pipeline using DVC+Git.](/docs/sim_ml_pipe.md) <br>
-☄️🥇 [Multi-Faceted Inference Benchmark Framework](/docs/vms-prototype.md) <br>
-☄️🥇 [Channel Improvement the impact of cuda base pre-processing](/docs/pre_pro_yolo_cu.md) <br>
-☄️🥇 [Issue with Kalman and Deep Sort Tracking](/docs/trck-issues.md) <br>
-☄️🥇 [Simple Memory Efficient Adaptive Frame rate Tracker](/docs/pr-tracker.md) <br>
-☄️🥇 [Custom Yolo Kernel for Faster Object Tracking](/docs/yolo-object-tracking.md) <br>
-☄️🥇 [Illusion of same operations on different neural network framework causing chaos](/docs/filling-the-gaps.md) <br>
-☄️🥇 [Good Design Patterns and coding Practices leading to automatic formation of large AI ecosystem suite](/docs/ai-ecosystem.md) <br>
+✔️🖋️ [Simple CI/CD Setup with Gitea](https://ckhire.github.io/blog/simple-ci-cd-with-gitea/) <br>
+✔️🖋️ [Streamlined On-Premise Code Collaboration: Introducing Gitea - Your Effortless Open-Source GitHub Alternative](https://ckhire.github.io/blog/on-premise-collaboration-with-gitea/) <br>
+☄️🥇 [AI developement evolution & AI/NN End-to-end Pipeline.](https://ckhire.github.io/blog/ai-development-evolution/) <br>
+☄️🥇 [Resposnible for design & implementation of ML workflow pipeline using DVC+Git.](https://ckhire.github.io/blog/ml-workflow-pipeline-dvc-git/) <br>
+☄️🥇 [Multi-Faceted Inference Benchmark Framework](https://ckhire.github.io/blog/multi-faceted-inference-benchmark-framework/) <br>
+☄️🥇 [Channel Improvement the impact of cuda base pre-processing](https://ckhire.github.io/blog/cuda-pre-processing-channel-improvement/) <br>
+☄️🥇 [Issue with Kalman and Deep Sort Tracking](https://ckhire.github.io/blog/kalman-deep-sort-tracking-issues/) <br>
+☄️🥇 [Simple Memory Efficient Adaptive Frame rate Tracker](https://ckhire.github.io/blog/adaptive-frame-rate-tracker/) <br>
+☄️🥇 [Custom Yolo Kernel for Faster Object Tracking](https://ckhire.github.io/blog/custom-yolo-kernel-object-tracking/) <br>
+☄️🥇 [Illusion of same operations on different neural network framework causing chaos](https://ckhire.github.io/blog/same-operations-different-frameworks/) <br>
+☄️🥇 [Good Design Patterns and coding Practices leading to automatic formation of large AI ecosystem suite](https://ckhire.github.io/blog/design-patterns-ai-ecosystem/) <br>
 ☄️🥇 [Simple Yolov5 Pre-processing CPU vs GPU](https://github.com/ckhire/video-analytics-labs/blob/master/Pre_Processing_CPU_vs_GPU_yolov5.md) <br>
 
-More on my blog: [devchait.github.io](https://devchait.github.io/docs/blog/)
+All posts, sorted by topic: [ckhire.github.io/blog](https://ckhire.github.io/blog/)
 
 ---
 
@@ -89,4 +90,4 @@ More on my blog: [devchait.github.io](https://devchait.github.io/docs/blog/)
 ### 📫 Get in touch
 
 Open to conversations about agentic AI, healthcare and medical imaging AI, and GPU/HPC performance work.
-Email [ckhire91@gmail.com](mailto:ckhire91@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/chaitanya-khire-7b35419a).
+Use the form on [my portfolio](https://ckhire.github.io/#contact), email [ckhire91@gmail.com](mailto:ckhire91@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/chaitanya-khire-7b35419a).
