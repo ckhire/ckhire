@@ -45,6 +45,7 @@ Hi, I'm Chaitanya. I write code that makes GPUs work hard, and lately, code that
 ---
 
 ### :writing_hand: Articles
+🆕🖋️ [Keeping Development Environments in Check for IEC 62304, Without a Platform Team](https://ckhire.github.io/blog/iec-62304-development-environments/) <br>
 ✔️🖋️ [Simple CI/CD Setup with Gitea](https://ckhire.github.io/blog/simple-ci-cd-with-gitea/) <br>
 ✔️🖋️ [Streamlined On-Premise Code Collaboration: Introducing Gitea - Your Effortless Open-Source GitHub Alternative](https://ckhire.github.io/blog/on-premise-collaboration-with-gitea/) <br>
 ☄️🥇 [AI developement evolution & AI/NN End-to-end Pipeline.](https://ckhire.github.io/blog/ai-development-evolution/) <br>
