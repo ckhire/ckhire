@@ -17,11 +17,14 @@
 
 ## About me
 
-I'm an AI and HPC engineering leader. As **HPC Specialist at Emtensor**, I architect a medical electromagnetic image reconstruction product under **IEC 62304**: GPU-accelerated 3D FDTD and Helmholtz solvers (reconstruction cut from **23 to 13 minutes**), MONAI brain segmentation, and compliant cloud, on-premise and regional deployment.
+Hi, I'm Chaitanya. I write code that makes GPUs work hard, and lately, code that makes AI agents work responsibly.
 
-I designed and architected a **HIPAA-compliant agentic Laboratory Experiment Management System** for medical image reconstruction research, with RAG, LLM-as-a-judge evaluation, guardrails and human-in-the-loop review. I've also run **research on LLM-as-a-judge strategy** and built **SWE coding agents with their judges and evaluation harness**, plus MCP servers and tools.
+- 🧲 **By day** I'm an HPC Specialist at Emtensor, working on electromagnetic image reconstruction for medical imaging. I got a 23-minute reconstruction down to 13, which mostly means less time staring at progress bars.
+- 🤖 **On the AI side** I build agentic systems: a lab experiment management system for imaging research, coding agents, MCP tools, and LLM judges that grade other LLMs. Someone has to keep the models honest.
+- 🏥 **In healthcare** I've learned that "it works on my machine" isn't enough. It also has to pass IEC 62304 and keep patient data safe.
+- 🧱 **What I enjoy most** is building the boring-but-solid frameworks that let a team ship faster without reinventing the wheel each sprint.
 
-I'm known for building the **foundational frameworks other engineers build on**: plugin- and pipeline-oriented AI libraries, shared tooling and MLOps practices adopted across teams. I've led teams of up to 15 engineers internationally while staying hands-on as the top technical reviewer.
+11 years in, I still get a small thrill when a kernel runs faster than expected.
 
 ---
 
