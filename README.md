@@ -10,7 +10,6 @@
 [![Email](https://img.shields.io/badge/Email-ckhire91%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ckhire91@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ckhire.github.io-22D3EE?style=for-the-badge&logo=githubpages&logoColor=white)](https://ckhire.github.io)
 [![Blog](https://img.shields.io/badge/Blog-Read-7C3AED?style=for-the-badge&logo=readme&logoColor=white)](https://ckhire.github.io/blog/)
-[![Resume](https://img.shields.io/badge/Resume-View-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white)](https://resume.io/r/DtVYeBl6O)
 
 </div>
 
